@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Skillvanto Team Signatures</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; background: #f5f5f5; }
+  h1 { color: #1B6B7B; font-size: 20px; margin-bottom: 20px; }
+  .instructions { background: #e8f4f6; border-left: 4px solid #1B6B7B; padding: 12px 16px; margin-bottom: 30px; border-radius: 4px; font-size: 14px; line-height: 1.6; }
+  .member { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+  .member-name-label { font-size: 13px; font-weight: bold; color: #1B6B7B; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .signature-box { border: 1px dashed #ccc; padding: 12px; border-radius: 4px; background: #fafafa; display: inline-block; }
+  .copy-hint { font-size: 12px; color: #888; margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1>Skillvanto Email Signatures</h1>
+<div class="instructions">
+  <strong>How to add your signature to Gmail:</strong><br>
+  1. Find your name below<br>
+  2. Click and drag to select everything inside the dashed box<br>
+  3. Copy (Ctrl+C or Cmd+C)<br>
+  4. Open Gmail → Settings → See all settings → General → Signature<br>
+  5. Click inside your signature box → Paste (Ctrl+V or Cmd+V)<br>
+  6. Click Save Changes
+</div>
+<script>
+const members = [
+  { name: "Rick Jones", email: "Rick.Jones@skillvanto.com", title: "Director of Business Development", phone: "307-216-6062" },
+  { name: "Sam White", email: "Sam.white@skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Sara Carter", email: "Sara.carter@Skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Sara Carter", email: "sara.carter@mail.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Sam White", email: "sam.white@mail.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Simon Cole", email: "Simon.Cole@mail.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Megan", email: "megan@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Ashley", email: "ashley@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Rachel", email: "rachel@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Jacob", email: "jacob@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Natalie", email: "natalie@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Lauren", email: "lauren@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Mark", email: "mark@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" },
+  { name: "Emma", email: "emma@hire.skillvanto.com", title: "Business Development Manager", phone: "307-216-6062" }
+];
+members.forEach(m => {
+  const div = document.createElement('div');
+  div.className = 'member';
+  div.innerHTML = `
+    <div class="member-name-label">${m.name} — ${m.email}</div>
+    <div class="signature-box">
+      <table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,sans-serif;">
+        <tr><td style="font-size:14px;font-weight:bold;color:#1B6B7B;padding:0;line-height:1.3;">${m.name}</td></tr>
+        <tr><td style="font-size:11px;color:#666;padding:0;line-height:1.3;">${m.title}</td></tr>
+        <tr><td style="padding:4px 0 4px;"><hr style="border:none;border-top:1.5px solid #1B6B7B;opacity:0.4;margin:0;width:160px;"></td></tr>
+        <tr><td style="font-size:11px;color:#444;padding:0;line-height:1.6;"><span style="color:#1B6B7B;font-weight:bold;">P:</span> ${m.phone}</td></tr>
+        <tr><td style="font-size:11px;color:#444;padding:0;line-height:1.6;"><span style="color:#1B6B7B;font-weight:bold;">E:</span> <a href="mailto:${m.email}" style="color:#1B6B7B;font-weight:bold;text-decoration:none;">${m.email}</a></td></tr>
+        <tr><td style="font-size:11px;color:#444;padding:0;line-height:1.6;"><span style="color:#1B6B7B;font-weight:bold;">W:</span> <a href="https://www.skillvanto.com" style="color:#1B6B7B;font-weight:bold;text-decoration:none;">www.skillvanto.com</a></td></tr>
+        <tr><td style="font-size:11px;color:#444;padding:0;line-height:1.6;"><span style="color:#1B6B7B;font-weight:bold;">A:</span> 30 N Gould St Ste R, Sheridan, WY 82801</td></tr>
+      </table>
+    </div>
+    <p class="copy-hint">Select all inside the dashed box → Copy → Paste into Gmail signature</p>
+  `;
+  document.body.appendChild(div);
+});
+</script>
+</body>
+</html>
